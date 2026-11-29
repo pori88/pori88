@@ -1,7 +1,5 @@
 # Hi, I'm Pourya 👋
 
----
-
 🎯 **Target role:** Junior Fullstack Developer
 
 🛠️ **Tech:**
